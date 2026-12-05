@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#000000">
   <meta name="description" content="HUKE CORP — velocidade e qualidade na entrega de tecnologia, consultoria e sistemas interativos.">
-  <title>HUKE CORP — Versão 7</title>
+  <title>HUKE CORP — Versão 8.2</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -46,9 +46,9 @@
       <div class="option-board" id="option-board" hidden>
         <div class="option-head"><span>SELECIONE UMA DIREÇÃO</span><button id="close-options" type="button">Fechar ×</button></div>
         <div class="option-list">
-          <button class="option" type="button" data-route="about"><span>01</span><strong>Sobre</strong><p>Como transformamos necessidade em entrega.</p><i>↗</i></button>
-          <button class="option" type="button" data-route="services"><span>02</span><strong>Serviços</strong><p>Veja soluções, entregáveis e solicite orçamento.</p><i>↗</i></button>
-          <button class="option" type="button" data-route="systems"><span>03</span><strong>Preview de sistemas</strong><p>Experimente 24 MVPs em mini telas.</p><i>↗</i></button>
+          <button class="option" type="button" data-route="home"><span>01</span><strong>Home</strong><p>Volte ao início da HUKE CORP.</p><i>↗</i></button>
+          <button class="option" type="button" data-route="about"><span>02</span><strong>Sobre</strong><p>Como transformamos necessidade em entrega.</p><i>↗</i></button>
+          <button class="option" type="button" data-route="services"><span>03</span><strong>Serviços</strong><p>Conheça as áreas de atuação e solicite um orçamento.</p><i>↗</i></button>
           <button class="option" type="button" data-route="contact"><span>04</span><strong>Contato</strong><p>Prepare uma conversa sobre seu projeto.</p><i>↗</i></button>
         </div>
       </div>
@@ -79,86 +79,72 @@
 
 
     <section class="view page services-page" id="services" aria-labelledby="services-title" hidden>
-      <div class="page-shell services-shell">
+      <div class="page-shell">
         <div class="page-index"><span>02</span><span>CATÁLOGO DE SERVIÇOS</span></div>
-        <div class="services-intro">
-          <div><p class="kicker">DO PROBLEMA À ENTREGA</p><h1 id="services-title">O QUE<br>PODEMOS<br><span>CONSTRUIR.</span></h1></div>
-          <p>Design, tecnologia e comunicação aplicados a necessidades reais. Escolha uma área para conhecer o que entregamos e iniciar uma conversa sobre seu projeto.</p>
+        <div class="services-heading">
+          <div><p class="kicker">DESIGN · TECNOLOGIA · EXECUÇÃO</p><h1 id="services-title">O QUE PODEMOS<br><span class="outline">CONSTRUIR.</span></h1></div>
+          <p>Explore as áreas de atuação. Cada serviço pode ser contratado individualmente ou combinado em um projeto integrado.</p>
         </div>
         <div class="service-filters" role="group" aria-label="Filtrar serviços">
           <button class="service-filter active" type="button" data-filter="all" aria-pressed="true">Todos <span>07</span></button>
-          <button class="service-filter" type="button" data-filter="design" aria-pressed="false">Design</button>
           <button class="service-filter" type="button" data-filter="software" aria-pressed="false">Software</button>
           <button class="service-filter" type="button" data-filter="automation" aria-pressed="false">Automação</button>
-          <button class="service-filter" type="button" data-filter="audiovisual" aria-pressed="false">Audiovisual</button>
+          <button class="service-filter" type="button" data-filter="design" aria-pressed="false">Design</button>
+          <button class="service-filter" type="button" data-filter="media" aria-pressed="false">Audiovisual</button>
           <button class="service-filter" type="button" data-filter="consulting" aria-pressed="false">Consultoria</button>
         </div>
-        <div class="services-grid" id="services-grid">
+        <div class="service-grid" id="service-grid">
           <article class="service-card" data-category="software">
-            <div class="service-card-top"><span>01 / PRESENÇA DIGITAL</span><b>WEB</b></div>
-            <div class="service-symbol">↗</div>
-            <h2>Sites e<br>plataformas</h2>
-            <p>Sites institucionais, páginas comerciais e plataformas web responsivas para apresentar sua marca, captar contatos e organizar serviços.</p>
-            <ul><li>Arquitetura e estrutura de páginas</li><li>Design responsivo e implementação</li><li>Formulários e integrações de contato</li><li>Publicação e configuração técnica</li></ul>
-            <a class="service-cta" href="https://wa.me/5511993019996?text=Olá%2C%20quero%20solicitar%20um%20orçamento%20para%20site%20ou%20plataforma." target="_blank" rel="noopener">Solicitar orçamento <span>↗</span></a>
+            <div class="service-card-top"><span>01 / PRESENÇA DIGITAL</span><b>WEB</b></div><div class="service-symbol">↗</div>
+            <h2>Sites e<br>plataformas</h2><p>Sites institucionais, páginas comerciais e plataformas web responsivas para apresentar sua marca e captar oportunidades.</p>
+            <ul><li>Arquitetura e estrutura de páginas</li><li>Design responsivo e implementação</li><li>Formulários e integrações</li><li>Publicação e configuração técnica</li></ul>
+            <a class="service-cta" target="_blank" rel="noopener" href="https://wa.me/5511993019996?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20para%20site%20ou%20plataforma.">Solicitar orçamento <b>↗</b></a>
           </article>
           <article class="service-card" data-category="software">
-            <div class="service-card-top"><span>02 / PRODUTO DIGITAL</span><b>SYS</b></div>
-            <div class="service-symbol">⌘</div>
-            <h2>Sistemas<br>sob medida</h2>
-            <p>Aplicações web e sistemas administrativos desenvolvidos conforme as regras e os fluxos específicos da operação.</p>
-            <ul><li>Painéis administrativos e dashboards</li><li>CRM, ERP e gestão interna</li><li>Banco de dados e APIs</li><li>Controle de acesso e documentação</li></ul>
-            <a class="service-cta" href="https://wa.me/5511993019996?text=Olá%2C%20quero%20conversar%20sobre%20um%20sistema%20sob%20medida." target="_blank" rel="noopener">Solicitar orçamento <span>↗</span></a>
+            <div class="service-card-top"><span>02 / PRODUTO DIGITAL</span><b>SYS</b></div><div class="service-symbol">⌘</div>
+            <h2>Sistemas<br>sob medida</h2><p>Aplicações web e sistemas administrativos construídos conforme os processos específicos da operação.</p>
+            <ul><li>CRM, ERP e painéis administrativos</li><li>Banco de dados e APIs</li><li>Gestão de usuários e permissões</li><li>Documentação e evolução</li></ul>
+            <a class="service-cta" target="_blank" rel="noopener" href="https://wa.me/5511993019996?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20um%20sistema%20sob%20medida.">Solicitar orçamento <b>↗</b></a>
           </article>
           <article class="service-card" data-category="automation">
-            <div class="service-card-top"><span>03 / EFICIÊNCIA OPERACIONAL</span><b>AUTO</b></div>
-            <div class="service-symbol">⌁</div>
-            <h2>Automação e<br>integrações</h2>
-            <p>Conexão entre ferramentas e automação de tarefas repetitivas para reduzir retrabalho e dar previsibilidade aos processos.</p>
-            <ul><li>Integração entre APIs e serviços</li><li>Automação de fluxos operacionais</li><li>Tratamento e sincronização de dados</li><li>IA aplicada com supervisão humana</li></ul>
-            <a class="service-cta" href="https://wa.me/5511993019996?text=Olá%2C%20quero%20avaliar%20uma%20automação%20ou%20integração." target="_blank" rel="noopener">Solicitar orçamento <span>↗</span></a>
+            <div class="service-card-top"><span>03 / EFICIÊNCIA OPERACIONAL</span><b>AUTO</b></div><div class="service-symbol">⌁</div>
+            <h2>Automação e<br>integrações</h2><p>Conexão entre ferramentas e automação de tarefas repetitivas para reduzir retrabalho e organizar processos.</p>
+            <ul><li>Integração entre APIs e serviços</li><li>Automação de fluxos</li><li>Sincronização e tratamento de dados</li><li>IA aplicada com supervisão humana</li></ul>
+            <a class="service-cta" target="_blank" rel="noopener" href="https://wa.me/5511993019996?text=Ol%C3%A1%2C%20quero%20avaliar%20uma%20automa%C3%A7%C3%A3o%20ou%20integra%C3%A7%C3%A3o.">Solicitar orçamento <b>↗</b></a>
           </article>
           <article class="service-card" data-category="design">
-            <div class="service-card-top"><span>04 / IDENTIDADE DE MARCA</span><b>BRAND</b></div>
-            <div class="service-symbol">◈</div>
-            <h2>Identidade<br>visual</h2>
-            <p>Construção de uma linguagem visual coerente para tornar marcas, produtos e iniciativas reconhecíveis e consistentes.</p>
-            <ul><li>Logotipo e sistema de marca</li><li>Paleta, tipografia e elementos gráficos</li><li>Diretrizes de aplicação</li><li>Peças digitais e materiais institucionais</li></ul>
-            <a class="service-cta" href="https://wa.me/5511993019996?text=Olá%2C%20quero%20solicitar%20um%20orçamento%20de%20identidade%20visual." target="_blank" rel="noopener">Solicitar orçamento <span>↗</span></a>
+            <div class="service-card-top"><span>04 / IDENTIDADE DE MARCA</span><b>BRAND</b></div><div class="service-symbol">◈</div>
+            <h2>Identidade<br>visual</h2><p>Construção de linguagem visual consistente para marcas, produtos e iniciativas.</p>
+            <ul><li>Logotipo e sistema de marca</li><li>Paleta, tipografia e elementos gráficos</li><li>Diretrizes de aplicação</li><li>Peças digitais e institucionais</li></ul>
+            <a class="service-cta" target="_blank" rel="noopener" href="https://wa.me/5511993019996?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20identidade%20visual.">Solicitar orçamento <b>↗</b></a>
           </article>
           <article class="service-card" data-category="design">
-            <div class="service-card-top"><span>05 / EXPERIÊNCIA DIGITAL</span><b>UX/UI</b></div>
-            <div class="service-symbol">⌗</div>
-            <h2>UX/UI e<br>prototipação</h2>
-            <p>Pesquisa, organização de fluxos e desenho de interfaces para produtos digitais mais claros, acessíveis e fáceis de usar.</p>
-            <ul><li>Mapeamento de jornadas e requisitos</li><li>Wireframes e protótipos</li><li>Interfaces e design systems</li><li>Validação de usabilidade</li></ul>
-            <a class="service-cta" href="https://wa.me/5511993019996?text=Olá%2C%20quero%20conversar%20sobre%20UX%2C%20UI%20ou%20prototipação." target="_blank" rel="noopener">Solicitar orçamento <span>↗</span></a>
+            <div class="service-card-top"><span>05 / EXPERIÊNCIA DIGITAL</span><b>UX/UI</b></div><div class="service-symbol">⌗</div>
+            <h2>UX/UI e<br>prototipação</h2><p>Organização de fluxos e desenho de interfaces para produtos digitais claros e fáceis de usar.</p>
+            <ul><li>Mapeamento de jornadas</li><li>Wireframes e protótipos</li><li>Interfaces e design systems</li><li>Validação de usabilidade</li></ul>
+            <a class="service-cta" target="_blank" rel="noopener" href="https://wa.me/5511993019996?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20UX%2C%20UI%20ou%20prototipa%C3%A7%C3%A3o.">Solicitar orçamento <b>↗</b></a>
           </article>
-          <article class="service-card" data-category="audiovisual">
-            <div class="service-card-top"><span>06 / CONTEÚDO E COMUNICAÇÃO</span><b>AV</b></div>
-            <div class="service-symbol">▶</div>
-            <h2>Produção<br>audiovisual</h2>
-            <p>Conteúdo visual e audiovisual para comunicação institucional, divulgação comercial, educação e projetos culturais.</p>
-            <ul><li>Planejamento e roteiro</li><li>Edição e finalização de vídeo</li><li>Adaptação para plataformas digitais</li><li>Conteúdo promocional e institucional</li></ul>
-            <a class="service-cta" href="https://wa.me/5511993019996?text=Olá%2C%20quero%20solicitar%20um%20orçamento%20audiovisual." target="_blank" rel="noopener">Solicitar orçamento <span>↗</span></a>
+          <article class="service-card" data-category="media">
+            <div class="service-card-top"><span>06 / CONTEÚDO E COMUNICAÇÃO</span><b>AV</b></div><div class="service-symbol">▶</div>
+            <h2>Produção<br>audiovisual</h2><p>Conteúdo visual e audiovisual para comunicação institucional, divulgação e projetos culturais.</p>
+            <ul><li>Planejamento e roteiro</li><li>Edição e finalização de vídeo</li><li>Adaptação para plataformas</li><li>Conteúdo promocional e institucional</li></ul>
+            <a class="service-cta" target="_blank" rel="noopener" href="https://wa.me/5511993019996?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20audiovisual.">Solicitar orçamento <b>↗</b></a>
           </article>
-          <article class="service-card service-card-wide" data-category="consulting">
-            <div class="service-card-top"><span>07 / DIREÇÃO TÉCNICA</span><b>TECH</b></div>
-            <div class="service-symbol">◎</div>
-            <h2>Consultoria<br>tecnológica</h2>
-            <p>Diagnóstico da operação, análise de viabilidade e definição de caminhos técnicos proporcionais ao problema, ao orçamento e à capacidade de evolução do projeto.</p>
-            <ul><li>Diagnóstico e levantamento de requisitos</li><li>Arquitetura e planejamento técnico</li><li>Modernização de processos e sistemas</li><li>Plano de execução e evolução</li></ul>
-            <a class="service-cta" href="https://wa.me/5511993019996?text=Olá%2C%20quero%20agendar%20uma%20conversa%20sobre%20consultoria%20tecnológica." target="_blank" rel="noopener">Solicitar orçamento <span>↗</span></a>
+          <article class="service-card" data-category="consulting">
+            <div class="service-card-top"><span>07 / DIREÇÃO TÉCNICA</span><b>TECH</b></div><div class="service-symbol">◎</div>
+            <h2>Consultoria<br>tecnológica</h2><p>Diagnóstico, análise de viabilidade e definição de caminhos técnicos adequados à necessidade do negócio.</p>
+            <ul><li>Diagnóstico e requisitos</li><li>Arquitetura e planejamento técnico</li><li>Modernização de processos</li><li>Plano de execução e evolução</li></ul>
+            <a class="service-cta" target="_blank" rel="noopener" href="https://wa.me/5511993019996?text=Ol%C3%A1%2C%20quero%20conversar%20sobre%20consultoria%20tecnol%C3%B3gica.">Solicitar orçamento <b>↗</b></a>
           </article>
         </div>
-        <div class="services-footnote"><span>ESCOPO DEFINIDO POR PROJETO</span><p>Valores, prazos e condições são definidos após entender o contexto, os requisitos e os entregáveis. Projetos sociais podem ser avaliados para atendimento gratuito ou a custo reduzido.</p></div>
-        <button class="text-button services-next" type="button" data-route="systems">Explorar demonstrações de sistemas <span>↗</span></button>
+        <div class="service-note"><strong>ESCOPO DEFINIDO POR PROJETO</strong><p>Valores, prazos e condições são definidos após entender o contexto, os requisitos e os entregáveis. Projetos sociais podem ser avaliados para atendimento gratuito ou a custo reduzido.</p></div>
+        <button class="text-button service-next" type="button" data-route="contact">Conversar sobre um projeto <span>↗</span></button>
       </div>
     </section>
 
     <section class="view page systems-page" id="systems" aria-labelledby="systems-title" hidden>
       <div class="page-shell systems-shell">
-        <div class="page-index"><span>02 / PREVIEW DE SISTEMAS</span><span id="progress-label">24 / 24 DESENVOLVIDOS</span></div>
+        <div class="page-index"><span>03 / PREVIEW DE SISTEMAS</span><span id="progress-label">24 / 24 DESENVOLVIDOS</span></div>
         <div class="systems-intro"><div><p class="kicker">SISTEMAS PARA UMA CIDADE</p><h1 id="systems-title">MVP LAB<span>.</span></h1></div><p>Selecione um sistema e use seu MVP dentro da mini tela. Cada domínio possui modelo, features e interface próprios; dados e infraestrutura são demonstrativos.</p></div>
         <div class="lab-layout">
           <aside class="catalog" aria-label="Catálogo de sistemas"><div class="catalog-title"><span>CATÁLOGO</span><b>V7</b></div><div id="catalog"></div></aside>
@@ -174,7 +160,7 @@
 
     <section class="view page contact-page" id="contact" aria-labelledby="contact-title" hidden>
       <div class="page-shell contact-shell">
-        <div class="page-index"><span>03</span><span>CONTATO</span></div>
+        <div class="page-index"><span>04</span><span>CONTATO</span></div>
         <div class="contact-grid">
           <div><p class="kicker">CONTATO DIRETO · RESPOSTAS HUMANAS</p><h1 id="contact-title">VAMOS<br>CONSTRUIR<br>ALGO<span class="signal-text">?</span></h1><p class="contact-note">Escolha o canal mais conveniente e conte o que precisa funcionar. Para facilitar a conversa, inclua o objetivo, o cenário atual, quem vai usar a solução e a prioridade do projeto.</p></div>
           <section class="contact-frame" aria-labelledby="contact-frame-title">
@@ -195,7 +181,7 @@
     </section>
   </main>
 
-  <footer class="page-footer" id="page-footer" hidden><span>HUKE CORP © <b id="year"></b> · VERSÃO 7</span><button class="button-reset" type="button" data-route="home">Voltar ao início ↑</button></footer>
+  <footer class="page-footer" id="page-footer" hidden><span>HUKE CORP © <b id="year"></b> · VERSÃO 8.2</span><button class="button-reset" type="button" data-route="home">Voltar ao início ↑</button></footer>
   <script src="catalog.js"></script>
   <script src="app.js"></script>
 </body>

@@ -1,6 +1,6 @@
 (()=>{
   'use strict';
-  const routes=['home','about','systems','contact'];
+  const routes=['home','about','services','systems','contact'];
   const catalog=window.HUKE_V7_CATALOG||[];
   const views=[...document.querySelectorAll('.view')];
   const topbar=document.getElementById('topbar'),footer=document.getElementById('page-footer'),shutter=document.getElementById('shutter');
@@ -13,14 +13,29 @@
 
   const esc=value=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   function closePanels(){optionBoard.hidden=true;startButton.setAttribute('aria-expanded','false');mobileMenu.hidden=true;menuButton.setAttribute('aria-expanded','false');document.body.classList.remove('locked')}
-  function renderRoute(route){views.forEach(view=>{const active=view.id===route;view.hidden=!active;view.classList.toggle('active',active);view.setAttribute('aria-hidden',String(!active))});const home=route==='home';topbar.hidden=home;footer.hidden=home;current=route;document.title={home:'HUKE CORP — Versão 7',about:'Sobre — HUKE CORP',systems:'Preview de sistemas — HUKE CORP',contact:'Contato — HUKE CORP'}[route];window.scrollTo(0,0);if(route==='systems')requestAnimationFrame(resizePreviewViewport)}
+  function renderRoute(route){views.forEach(view=>{const active=view.id===route;view.hidden=!active;view.classList.toggle('active',active);view.setAttribute('aria-hidden',String(!active))});const home=route==='home';topbar.hidden=home;footer.hidden=home;current=route;document.title={home:'HUKE CORP — Versão 8.2',about:'Sobre — HUKE CORP',services:'Serviços — HUKE CORP',systems:'Preview de sistemas — HUKE CORP',contact:'Contato — HUKE CORP'}[route];window.scrollTo(0,0);if(route==='systems')requestAnimationFrame(resizePreviewViewport)}
   function navigate(route,updateHistory=true){if(!routes.includes(route)||route===current||busy){closePanels();return}busy=true;closePanels();const finish=()=>{renderRoute(route);if(updateHistory)history.pushState({route},'',route==='home'?location.pathname:'#'+route);setTimeout(()=>busy=false,30)};if(reduceMotion.matches){finish();return}shutter.classList.remove('running');void shutter.offsetWidth;shutter.classList.add('running');setTimeout(finish,460)}
   document.querySelectorAll('[data-route]').forEach(button=>button.addEventListener('click',()=>navigate(button.dataset.route)));
   startButton.addEventListener('click',()=>{optionBoard.hidden=false;startButton.setAttribute('aria-expanded','true');document.body.classList.add('locked');optionBoard.querySelector('.option')?.focus()});
   document.getElementById('close-options').addEventListener('click',closePanels);
   menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';mobileMenu.hidden=!open;menuButton.setAttribute('aria-expanded',String(open));document.body.classList.toggle('locked',open)});
   document.addEventListener('keydown',event=>{if(event.key==='Escape')closePanels()});
+
   window.addEventListener('popstate',()=>renderRoute(routes.includes(location.hash.slice(1))?location.hash.slice(1):'home'));
+
+  // Catálogo comercial V8 integrado à navegação e identidade visual da V7.
+  document.querySelectorAll('.service-filter').forEach(button=>button.addEventListener('click',()=>{
+    const key=button.dataset.filter;
+    document.querySelectorAll('.service-filter').forEach(filter=>{
+      const active=filter===button;
+      filter.classList.toggle('active',active);
+      filter.setAttribute('aria-pressed',String(active));
+    });
+    document.querySelectorAll('.service-card').forEach(card=>{
+      card.hidden=key!=='all'&&card.dataset.category!==key;
+    });
+  }));
+
 
   function buildCatalog(){
     const root=document.getElementById('catalog');root.replaceChildren();
