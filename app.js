@@ -63,7 +63,7 @@
     document.querySelectorAll('.system-link').forEach(button=>button.classList.toggle('active',button.dataset.system===id));
     document.getElementById('preview-path').textContent=`${item.category} / ${item.id}`.toUpperCase();document.getElementById('preview-title').textContent=item.title;
     document.getElementById('screen-address').textContent=`huke://v7/${categorySlug[item.category]}/${item.id}`;document.getElementById('stage-note').textContent=`${item.objective} Demo local com dados sintéticos; nenhuma transação é real.`;
-    document.getElementById('wasm-state').innerHTML='<i></i> CARREGANDO';frame.title=`MVP do sistema ${item.title}`;frame.src=item.url;renderMap(item);
+    document.getElementById('wasm-state').innerHTML='<i></i> CARREGANDO';frame.title=`MVP do sistema ${item.title}`;frame.src=item.url+'?v=8.2';renderMap(item);
   }
   frame.addEventListener('load',()=>{document.getElementById('wasm-state').innerHTML='<i></i> WASM EMBUTIDO'});
   if('ResizeObserver'in window)new ResizeObserver(resizePreviewViewport).observe(previewViewport);else window.addEventListener('resize',resizePreviewViewport);
